@@ -3,6 +3,7 @@ import { initializeApp, getApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 import { getAuth } from "firebase/auth";
 
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyC94Jyt_bMWfHEl-ZyElY8clJC0oN6uw0o",
   authDomain: "to-do-app-79014.firebaseapp.com",
@@ -12,8 +13,7 @@ const firebaseConfig = {
   messagingSenderId: "330911128193",
   appId: "1:330911128193:web:41564a0ef6e0d1b1794b80",
   measurementId: "G-BYREDX0N9V"
-}; // ✅ fixed closing brace + semicolon
-
+};
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 
